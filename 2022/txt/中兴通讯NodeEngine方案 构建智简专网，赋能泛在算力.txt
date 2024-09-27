@@ -1,0 +1,113 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+中兴通讯NodeEngine方案 构建智简专网，赋能泛在算力
+
+
+Page 1 of 2
+
+中兴通讯NodeEngine方案 构建智简专网，赋能泛在算力
+
+中兴通讯NodeEngine方案 构建智简专网，赋能泛在算力
+
+China Industry Information Database (Chinese - Simplified)
+
+June 7, 2022 Tuesday
+
+Copyright 2022 Benchmark Information Limited
+
+All Rights Reserved
+
+Copyright 2022 China Industry News Information Association
+
+Length: 150 words
+
+Body
+
+　　
+随着5G网络建设的日趋完善，新产品、新业态、新模式不断涌现，其根本目的都是为了满足智能化、多样化、经济
+化的用户需求，而作为支撑各类特色服务的基础，5G网络算力如何提供已成为业界关注的焦点问题。为此，中兴通
+讯业界首家提出NodeEngine基站内置算力引擎方案，仅需在BBU新增一块算力单板，即可实现算网的充分融合，有
+效发挥5G基站站点多、覆盖广泛的优势，低成本高效率满足单站直至整网的用户算力服务需求。
+
+NodeEngine首先可实现本地分流这一基础功能构建5G智简专网，并提供站点级算力增强，通过在现网BBU空闲槽位
+中插入一块算力引擎单板，即可在一个小时之内完成专网业务开通，无需工勘、无需新增机房空间，成本优势显著。
+NodeEngine可实现终端数据“一跳直达”本地应用服务器，既确保了专网数据的安全性，在时延上也有先天的优势。
+
+更进一步，NodeEngine依托基站侧的算力增强，可以提供丰富的功能，以满足不同维度的业务需求。在业务保障方
+面，可提供10ms@99.999%的确定性保障;在视频传输上，可提供80ms超低时延端到端视频传输，较传统方案时延缩
+短80%以上，并确保视频在40%丢包情况下不卡顿;在定位能力上，可实现亚米级高精度定位;在便捷运维领域，提供
+了本地自服务门户，为园区现场实现本地业务可视可配可控。
+
+由于充分贴合用户真实需求，NodeEngine推出后，得到了运营商和行业客户的广泛认可，至目前为止，已在10多个
+行业、110多个项目中有了案例应用，涵盖智慧矿山、智能制造、智慧文娱、智慧民生、智慧医疗等各个领域，取得
+了良好的应用成果。
+
+NodeEngine不仅可实现站点级的算力增强，还可更进一步作为算力基站，以5G边缘云的形式纳入算力网络体系。伴
+随算网大脑的部署，实现算力资源统一管理、算力统一编排/调度，并充分结合5G基站分布广、覆盖深的优势，为最
+终用户提供泛在算力服务。
+
+https://advance.lexis.com/api/document?collection=news&id=urn:contentItem:65MN-5JR1-DYMS-S2G3-00000-00&context=1519360
+
+
+Page 2 of 2
+
+中兴通讯NodeEngine方案 构建智简专网，赋能泛在算力
+
+NodeEngine充分发挥了基站侧部署算力在网络边缘位置和已有站点资源两方面的优势，成本可控、组网迅速、功能
+丰富、拓展方便，相信其广泛应用会进一步加快行业数字化转型步伐，为千行百业提供更优质的算力服务。
+
+Classification
+
+Language: CHINESE; 汉语
+
+Publication-Type: Web Publication
+
+Geographic: China
+
+Load-Date: June 7, 2022
+
+End of Document
+
+
+	中兴通讯NodeEngine方案 构建智简专网，赋能泛在算力
+	Bookmark_52
+	Body
+	Classification
+
+
